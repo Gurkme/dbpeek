@@ -6,7 +6,7 @@ A command-line tool for extracting database names through blind SQL injection. B
 
 ## Preview
 
-![dbpeek in action](images/preview.png)
+![dbpeek in action](assets/dbpeek.png)
 
 ---
 
@@ -51,7 +51,7 @@ python3 dbpeek.py -u http://site.com/search -p search -s Welcome -l 15
 
 Open your browser's DevTools, go to the Network tab, submit the form, and look at the request body. If you see something like `search=airpodspro`, then `search` is your parameter.
 
-![Finding the parameter](images/devtools.png)
+![Finding the parameter](images/requests_panel.png)
 
 ---
 
