@@ -1,6 +1,6 @@
 # dbpeek
 
-A command-line tool for extracting database names through blind SQL injection. Built for educational purposes and authorized penetration testing only.
+A command-line tool for extracting database names through blind SQL injection. Built for educational purposes and authorized penetration testing only
 
 ---
 
